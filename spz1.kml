@@ -3970,7 +3970,6 @@
 <Placemark><styleUrl>#s9</styleUrl><LineString><tessellate>1</tessellate><coordinates>126.96280005,36.98454230 126.96279949,36.98454241 126.96279894,36.98454252 126.96279908,36.98454297</coordinates></LineString></Placemark>
 <Placemark><styleUrl>#s9</styleUrl><LineString><tessellate>1</tessellate><coordinates>126.96279963,36.98454097 126.96279977,36.98454141 126.96279991,36.98454185 126.96280005,36.98454230</coordinates></LineString></Placemark>
 <Placemark><styleUrl>#s9</styleUrl><LineString><tessellate>1</tessellate><coordinates>126.96280005,36.98454230 126.96280060,36.98454219</coordinates></LineString></Placemark>
-<Placemark><styleUrl>#s9</styleUrl><LineString><tessellate>1</tessellate><coordinates>126.96284564,36.98490538 126.96284432,36.98490115 126.96284338,36.98489688 126.96284280,36.98489258 126.96284260,36.98488826 126.96284276,36.98488394 126.96284329,36.98487964 126.96284419,36.98487536 126.96284546,36.98487113</coordinates></LineString></Placemark>
 <Placemark><styleUrl>#s9</styleUrl><LineString><tessellate>1</tessellate><coordinates>126.96534285,36.97490743 126.96534046,36.97491442</coordinates></LineString></Placemark>
 <Placemark><styleUrl>#s9</styleUrl><LineString><tessellate>1</tessellate><coordinates>126.96534412,36.97490756 126.96534192,36.97491498</coordinates></LineString></Placemark>
 <Placemark><styleUrl>#s9</styleUrl><LineString><tessellate>1</tessellate><coordinates>126.96534538,36.97490769 126.96534265,36.97491526</coordinates></LineString></Placemark>
@@ -4334,6 +4333,7 @@
 <Placemark><styleUrl>#sa</styleUrl><LineString><tessellate>1</tessellate><coordinates>126.96296035,36.98495701 126.96296062,36.98495601 126.96296076,36.98495645 126.96296090,36.98495690 126.96296035,36.98495701</coordinates></LineString></Placemark>
 <Placemark><styleUrl>#sa</styleUrl><LineString><tessellate>1</tessellate><coordinates>126.96300952,36.98499392 126.96300980,36.98499292 126.96300993,36.98499336 126.96301007,36.98499381 126.96300952,36.98499392</coordinates></LineString></Placemark>
 <Placemark><styleUrl>#sa</styleUrl><LineString><tessellate>1</tessellate><coordinates>126.96305869,36.98503083 126.96305897,36.98502983 126.96305911,36.98503027 126.96305924,36.98503072 126.96305869,36.98503083</coordinates></LineString></Placemark>
+<Placemark><styleUrl>#sa</styleUrl><LineString><tessellate>1</tessellate><coordinates>126.96284564,36.98490538 126.96284432,36.98490115 126.96284338,36.98489688 126.96284280,36.98489258 126.96284260,36.98488826 126.96284276,36.98488394 126.96284329,36.98487964 126.96284419,36.98487536 126.96284546,36.98487113</coordinates></LineString></Placemark>
 </Folder>
 <Folder><name>3-3. 서평택 S/S 테두리(검정)</name>
 <Placemark><styleUrl>#sb</styleUrl><LineString><tessellate>1</tessellate><coordinates>126.96657310,36.97472953 126.96657537,36.97473472 126.96651321,36.97493001 126.96593098,36.97481006 126.96601687,36.97454175</coordinates></LineString></Placemark>
