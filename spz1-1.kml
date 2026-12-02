@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>평택전력구(서평택-고덕#3) 3공구</name>
+    <Placemark>
+      <name>도달구 (-50.4m, TBM 1140m)</name>
+      <description>경기도 평택시 오성면 길음리 506</description>
+      <Point>
+        <coordinates>126.96533,36.975,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>공사 종점 (TBM 1140m)</name>
+      <description>경기도 평택시 오성면 길음리 147-5</description>
+      <Point>
+        <coordinates>126.96272,36.98462,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>발진구 (기시공, -62m)</name>
+      <description>경기도 평택시 오성면 길음리 150-9</description>
+      <Point>
+        <coordinates>126.96271,36.98465,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>공사 시점 (개착 103m)</name>
+      <description>경기도 평택시 오성면 길음리 506-1</description>
+      <Point>
+        <coordinates>126.96622,36.97489,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
