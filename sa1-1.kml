@@ -3,10 +3,59 @@
   <Document>
     <name>영동선(서창~안산) 확장 1공구</name>
     <Placemark>
+      <name>1공구 종점</name>
+      <description>경기도 시흥시 월곶동 520-356</description>
+      <Point>
+        <coordinates>126.74625,37.39228,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>통로박스 확장 4m</name>
+      <description>경기도 시흥시 월곶동 520-356</description>
+      <Point>
+        <coordinates>126.74427,37.39497,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>옥외공동구 (도로횡단 시공)</name>
       <description>인천광역시 남동구 논현동 33-24</description>
       <Point>
-        <coordinates>126.73984,37.40908,0</coordinates>
+        <coordinates>126.7399,37.40909,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>통로 박스 확장 16.09m</name>
+      <description>인천광역시 남동구 논현동 111-464</description>
+      <Point>
+        <coordinates>126.74153,37.40046,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>수로암거 확장 32.6m</name>
+      <description>인천광역시 남동구 논현동 66-11</description>
+      <Point>
+        <coordinates>126.74126,37.40189,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>통로박스 4.5*4.5 확장 15.65m</name>
+      <description>인천광역시 남동구 논현동 66-11</description>
+      <Point>
+        <coordinates>126.74099,37.40258,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>수로박스 2*2 88.07m</name>
+      <description>인천광역시 남동구 도림동 166-2</description>
+      <Point>
+        <coordinates>126.73859,37.41853,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>수로 박스 확장 40.65m</name>
+      <description>인천광역시 남동구 도림동 155-13</description>
+      <Point>
+        <coordinates>126.73839,37.41979,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -56,13 +105,6 @@
       <description>인천광역시 남동구 논현동 9-9</description>
       <Point>
         <coordinates>126.73931,37.41802,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>1공구 종점</name>
-      <description>경기도 시흥시 월곶동 520-103</description>
-      <Point>
-        <coordinates>126.74746,37.39127,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
